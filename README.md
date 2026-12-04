@@ -3,8 +3,9 @@
 I’m Prady Saligram, Stanford CS + Math dual major, building quant trading engines, factor models, RL agents for finance and scalable ML/HPC pipelines. Always up for collabs on alpha signals, backtests, cluster setups and next-gen research.
 
 [![Linkedin Badge](https://img.shields.io/badge/-PradySaligram-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/prady-saligram/)  
-[![Gmail Badge](https://img.shields.io/badge/-psaligram@stanford.edu-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:psaligram@stanford.edu)  
-[![Website Badge](https://img.shields.io/badge/-Portfolio-black?style=flat-square&logo=Wordpress&logoColor=white)](https://prady-saligram.github.io/portfolio/#/)
+[![Gmail Badge](https://img.shields.io/badge/-saligram@stanford.edu-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:saligram@stanford.edu)  
+[![Website Badge](https://img.shields.io/badge/-pradysaligram.com-black?style=flat-square&logo=googlechrome&logoColor=white)](https://pradysaligram.com)  
+[![X Badge](https://img.shields.io/badge/-@PradySaligram-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/PradySaligram)
 
 ## ⚡ Technologies
 
